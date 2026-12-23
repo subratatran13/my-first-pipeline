@@ -1,0 +1,9 @@
+name: My First Robot
+on: [push]
+
+jobs:
+  say-hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print a greeting
+        run: echo "Success! My very first CI/CD pipeline just ran!"
